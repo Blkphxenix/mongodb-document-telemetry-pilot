@@ -1,0 +1,2867 @@
+[
+  {
+    "sensor_id": "S101",
+    "tipo": "Temperatura",
+    "valor": 28.35,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4054,
+        -3.7037
+      ]
+    },
+    "timestamp": "2026-03-02T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S102",
+    "tipo": "Humedad",
+    "valor": 45.94,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3982,
+        2.1567
+      ]
+    },
+    "timestamp": "2026-03-03T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S103",
+    "tipo": "Presion",
+    "valor": 1019.93,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7253,
+        -9.1376
+      ]
+    },
+    "timestamp": "2026-03-04T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S104",
+    "tipo": "Luminosidad",
+    "valor": 610.14,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4713,
+        -0.3694
+      ]
+    },
+    "timestamp": "2026-03-05T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S105",
+    "tipo": "Temperatura",
+    "valor": 23.65,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1654,
+        -8.6265
+      ]
+    },
+    "timestamp": "2026-03-06T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S106",
+    "tipo": "Humedad",
+    "valor": 75.02,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4202,
+        -3.7155
+      ]
+    },
+    "timestamp": "2026-03-07T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S107",
+    "tipo": "Presion",
+    "valor": 1017.18,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3859,
+        2.178
+      ]
+    },
+    "timestamp": "2026-03-08T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S108",
+    "tipo": "Luminosidad",
+    "valor": 320.85,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7277,
+        -9.148
+      ]
+    },
+    "timestamp": "2026-03-09T14:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S109",
+    "tipo": "Temperatura",
+    "valor": 33.43,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4843,
+        -0.3634
+      ]
+    },
+    "timestamp": "2026-03-10T15:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 32.03,
+        "timestamp": "2026-03-10T13:00:00Z"
+      },
+      {
+        "valor": 32.83,
+        "timestamp": "2026-03-10T14:00:00Z"
+      },
+      {
+        "valor": 33.43,
+        "timestamp": "2026-03-10T15:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S110",
+    "tipo": "Humedad",
+    "valor": 38.74,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1729,
+        -8.6287
+      ]
+    },
+    "timestamp": "2026-03-11T16:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S111",
+    "tipo": "Presion",
+    "valor": 1006.18,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.412,
+        -3.7021
+      ]
+    },
+    "timestamp": "2026-03-12T17:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S112",
+    "tipo": "Luminosidad",
+    "valor": 574.23,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3861,
+        2.1799
+      ]
+    },
+    "timestamp": "2026-03-13T18:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S113",
+    "tipo": "Temperatura",
+    "valor": 31.8,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7246,
+        -9.1536
+      ]
+    },
+    "timestamp": "2026-03-14T19:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S114",
+    "tipo": "Humedad",
+    "valor": 54.54,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4658,
+        -0.3786
+      ]
+    },
+    "timestamp": "2026-03-01T20:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S115",
+    "tipo": "Presion",
+    "valor": 1001.26,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1605,
+        -8.6291
+      ]
+    },
+    "timestamp": "2026-03-02T21:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S116",
+    "tipo": "Luminosidad",
+    "valor": 516.09,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.417,
+        -3.6963
+      ]
+    },
+    "timestamp": "2026-03-03T06:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S117",
+    "tipo": "Temperatura",
+    "valor": 23.97,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3871,
+        2.1811
+      ]
+    },
+    "timestamp": "2026-03-04T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S118",
+    "tipo": "Humedad",
+    "valor": 58.48,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7199,
+        -9.1265
+      ]
+    },
+    "timestamp": "2026-03-05T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 57.08,
+        "timestamp": "2026-03-05T06:00:00Z"
+      },
+      {
+        "valor": 57.88,
+        "timestamp": "2026-03-05T07:00:00Z"
+      },
+      {
+        "valor": 58.48,
+        "timestamp": "2026-03-05T08:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S119",
+    "tipo": "Presion",
+    "valor": 1004.29,
+    "unidad": "mbar",
+    "estado": "mantenimiento",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4704,
+        -0.3905
+      ]
+    },
+    "timestamp": "2026-03-06T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S120",
+    "tipo": "Luminosidad",
+    "valor": 574.61,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1468,
+        -8.6426
+      ]
+    },
+    "timestamp": "2026-03-07T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S121",
+    "tipo": "Temperatura",
+    "valor": 30.27,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4284,
+        -3.7157
+      ]
+    },
+    "timestamp": "2026-03-08T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S122",
+    "tipo": "Humedad",
+    "valor": 46.22,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3865,
+        2.1681
+      ]
+    },
+    "timestamp": "2026-03-09T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S123",
+    "tipo": "Presion",
+    "valor": 1010.79,
+    "unidad": null,
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7339,
+        -9.1355
+      ]
+    },
+    "timestamp": "2026-03-10T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S124",
+    "tipo": "Luminosidad",
+    "valor": 732.85,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.469,
+        -0.3634
+      ]
+    },
+    "timestamp": "2026-03-11T14:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S125",
+    "tipo": "Temperatura",
+    "valor": 31.09,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1593,
+        -8.6273
+      ]
+    },
+    "timestamp": "2026-03-12T15:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S126",
+    "tipo": "Humedad",
+    "valor": 59.59,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.411,
+        -3.6948
+      ]
+    },
+    "timestamp": "2026-03-13T16:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S127",
+    "tipo": "Presion",
+    "valor": 1010.13,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3868,
+        2.1801
+      ]
+    },
+    "timestamp": "2026-03-14T17:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 1008.73,
+        "timestamp": "2026-03-14T15:00:00Z"
+      },
+      {
+        "valor": 1009.53,
+        "timestamp": "2026-03-14T16:00:00Z"
+      },
+      {
+        "valor": 1010.13,
+        "timestamp": "2026-03-14T17:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S128",
+    "tipo": "Luminosidad",
+    "valor": 198.54,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7161,
+        -9.1462
+      ]
+    },
+    "timestamp": "2026-03-01T18:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S129",
+    "tipo": "Temperatura",
+    "valor": 27.43,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4746,
+        -0.3734
+      ]
+    },
+    "timestamp": "2026-03-02T19:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S130",
+    "tipo": "Humedad",
+    "valor": 80.15,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1586,
+        -8.6294
+      ]
+    },
+    "timestamp": "2026-03-03T20:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S131",
+    "tipo": "Presion",
+    "valor": 1012.32,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4096,
+        -3.7042
+      ]
+    },
+    "timestamp": "2026-03-04T21:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S132",
+    "tipo": "Luminosidad",
+    "valor": 492.39,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3972,
+        2.1778
+      ]
+    },
+    "timestamp": "2026-03-05T06:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S133",
+    "tipo": "Temperatura",
+    "valor": 24.98,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7345,
+        -9.1294
+      ]
+    },
+    "timestamp": "2026-03-06T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S134",
+    "tipo": "Humedad",
+    "valor": 68.78,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4824,
+        -0.3883
+      ]
+    },
+    "timestamp": "2026-03-07T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S135",
+    "tipo": "Presion",
+    "valor": 1010.68,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1665,
+        -8.6286
+      ]
+    },
+    "timestamp": "2026-03-08T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S136",
+    "tipo": "Luminosidad",
+    "valor": 651.77,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4308,
+        -3.6898
+      ]
+    },
+    "timestamp": "2026-03-09T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 650.37,
+        "timestamp": "2026-03-09T08:00:00Z"
+      },
+      {
+        "valor": 651.17,
+        "timestamp": "2026-03-09T09:00:00Z"
+      },
+      {
+        "valor": 651.77,
+        "timestamp": "2026-03-09T10:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S137",
+    "tipo": "Temperatura",
+    "valor": 24.11,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3868,
+        2.1555
+      ]
+    },
+    "timestamp": "2026-03-10T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S138",
+    "tipo": "Humedad",
+    "valor": 71.63,
+    "unidad": "%",
+    "estado": "mantenimiento",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7223,
+        -9.1514
+      ]
+    },
+    "timestamp": "2026-03-11T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S139",
+    "tipo": "Presion",
+    "valor": 998.39,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4672,
+        -0.3778
+      ]
+    },
+    "timestamp": "2026-03-12T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S140",
+    "tipo": "Luminosidad",
+    "valor": 702.02,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1429,
+        -8.6267
+      ]
+    },
+    "timestamp": "2026-03-13T14:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S141",
+    "tipo": "Temperatura",
+    "valor": 23.79,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4043,
+        -3.695
+      ]
+    },
+    "timestamp": "2026-03-14T15:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S142",
+    "tipo": "Humedad",
+    "valor": 81.86,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.391,
+        2.1762
+      ]
+    },
+    "timestamp": "2026-03-01T16:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S143",
+    "tipo": "Presion",
+    "valor": 1002.33,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7274,
+        -9.1352
+      ]
+    },
+    "timestamp": "2026-03-02T17:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S144",
+    "tipo": "Luminosidad",
+    "valor": 610.94,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4643,
+        -0.3738
+      ]
+    },
+    "timestamp": "2026-03-03T18:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S145",
+    "tipo": "Temperatura",
+    "valor": 31.96,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1714,
+        -8.6293
+      ]
+    },
+    "timestamp": "2026-03-04T19:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 30.56,
+        "timestamp": "2026-03-04T17:00:00Z"
+      },
+      {
+        "valor": 31.36,
+        "timestamp": "2026-03-04T18:00:00Z"
+      },
+      {
+        "valor": 31.96,
+        "timestamp": "2026-03-04T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S146",
+    "tipo": "Humedad",
+    "valor": 63.81,
+    "unidad": null,
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4058,
+        -3.7121
+      ]
+    },
+    "timestamp": "2026-03-05T20:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S147",
+    "tipo": "Presion",
+    "valor": 1012.13,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.4011,
+        2.1799
+      ]
+    },
+    "timestamp": "2026-03-06T21:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S148",
+    "tipo": "Luminosidad",
+    "valor": 703.63,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7098,
+        -9.1342
+      ]
+    },
+    "timestamp": "2026-03-07T06:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S149",
+    "tipo": "Temperatura",
+    "valor": 24.79,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4784,
+        -0.3638
+      ]
+    },
+    "timestamp": "2026-03-08T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S150",
+    "tipo": "Humedad",
+    "valor": 60.48,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1553,
+        -8.6199
+      ]
+    },
+    "timestamp": "2026-03-09T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S151",
+    "tipo": "Presion",
+    "valor": 1000.97,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4077,
+        -3.7184
+      ]
+    },
+    "timestamp": "2026-03-10T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S152",
+    "tipo": "Luminosidad",
+    "valor": 374.33,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.399,
+        2.1551
+      ]
+    },
+    "timestamp": "2026-03-11T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S153",
+    "tipo": "Temperatura",
+    "valor": 19.95,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7179,
+        -9.1312
+      ]
+    },
+    "timestamp": "2026-03-12T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S154",
+    "tipo": "Humedad",
+    "valor": 49.88,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4702,
+        -0.3815
+      ]
+    },
+    "timestamp": "2026-03-13T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 48.48,
+        "timestamp": "2026-03-13T10:00:00Z"
+      },
+      {
+        "valor": 49.28,
+        "timestamp": "2026-03-13T11:00:00Z"
+      },
+      {
+        "valor": 49.88,
+        "timestamp": "2026-03-13T12:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S155",
+    "tipo": "Presion",
+    "valor": 1024.57,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1527,
+        -8.6405
+      ]
+    },
+    "timestamp": "2026-03-14T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S156",
+    "tipo": "Luminosidad",
+    "valor": 266.18,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4189,
+        -3.6947
+      ]
+    },
+    "timestamp": "2026-03-01T14:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S157",
+    "tipo": "Temperatura",
+    "valor": 25.32,
+    "unidad": "C",
+    "estado": "mantenimiento",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.388,
+        2.1666
+      ]
+    },
+    "timestamp": "2026-03-02T15:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S158",
+    "tipo": "Humedad",
+    "valor": 38.41,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7252,
+        -9.1339
+      ]
+    },
+    "timestamp": "2026-03-03T16:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S159",
+    "tipo": "Presion",
+    "valor": 1023.8,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4669,
+        -0.3854
+      ]
+    },
+    "timestamp": "2026-03-04T17:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S160",
+    "tipo": "Luminosidad",
+    "valor": 649.83,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1443,
+        -8.6278
+      ]
+    },
+    "timestamp": "2026-03-05T18:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S161",
+    "tipo": "Temperatura",
+    "valor": 22.76,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4154,
+        -3.6962
+      ]
+    },
+    "timestamp": "2026-03-06T19:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S162",
+    "tipo": "Humedad",
+    "valor": 41.33,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3937,
+        2.1799
+      ]
+    },
+    "timestamp": "2026-03-07T20:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S163",
+    "tipo": "Presion",
+    "valor": 1012.47,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7232,
+        -9.1307
+      ]
+    },
+    "timestamp": "2026-03-08T21:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 1011.07,
+        "timestamp": "2026-03-08T19:00:00Z"
+      },
+      {
+        "valor": 1011.87,
+        "timestamp": "2026-03-08T20:00:00Z"
+      },
+      {
+        "valor": 1012.47,
+        "timestamp": "2026-03-08T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S164",
+    "tipo": "Luminosidad",
+    "valor": 652.85,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4836,
+        -0.3865
+      ]
+    },
+    "timestamp": "2026-03-09T06:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S165",
+    "tipo": "Temperatura",
+    "valor": 26.66,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1546,
+        -8.6313
+      ]
+    },
+    "timestamp": "2026-03-10T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S166",
+    "tipo": "Humedad",
+    "valor": 51.86,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4042,
+        -3.7097
+      ]
+    },
+    "timestamp": "2026-03-11T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S167",
+    "tipo": "Presion",
+    "valor": 1019.85,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3803,
+        2.1685
+      ]
+    },
+    "timestamp": "2026-03-12T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S168",
+    "tipo": "Luminosidad",
+    "valor": 362.44,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7198,
+        -9.1403
+      ]
+    },
+    "timestamp": "2026-03-13T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S169",
+    "tipo": "Temperatura",
+    "valor": 33.28,
+    "unidad": null,
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4694,
+        -0.3877
+      ]
+    },
+    "timestamp": "2026-03-14T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S170",
+    "tipo": "Humedad",
+    "valor": 76.55,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1668,
+        -8.6196
+      ]
+    },
+    "timestamp": "2026-03-01T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S171",
+    "tipo": "Presion",
+    "valor": 1022.6,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4087,
+        -3.6902
+      ]
+    },
+    "timestamp": "2026-03-02T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S172",
+    "tipo": "Luminosidad",
+    "valor": 618.66,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3918,
+        2.1658
+      ]
+    },
+    "timestamp": "2026-03-03T14:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 617.26,
+        "timestamp": "2026-03-03T12:00:00Z"
+      },
+      {
+        "valor": 618.06,
+        "timestamp": "2026-03-03T13:00:00Z"
+      },
+      {
+        "valor": 618.66,
+        "timestamp": "2026-03-03T14:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S173",
+    "tipo": "Temperatura",
+    "valor": 36.13,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7328,
+        -9.1342
+      ]
+    },
+    "timestamp": "2026-03-04T15:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S174",
+    "tipo": "Humedad",
+    "valor": 62.54,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4655,
+        -0.3866
+      ]
+    },
+    "timestamp": "2026-03-05T16:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S175",
+    "tipo": "Presion",
+    "valor": 1001.07,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1601,
+        -8.6279
+      ]
+    },
+    "timestamp": "2026-03-06T17:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S176",
+    "tipo": "Luminosidad",
+    "valor": 498.1,
+    "unidad": "lx",
+    "estado": "mantenimiento",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4233,
+        -3.7021
+      ]
+    },
+    "timestamp": "2026-03-07T18:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S177",
+    "tipo": "Temperatura",
+    "valor": 24.14,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3788,
+        2.1624
+      ]
+    },
+    "timestamp": "2026-03-08T19:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S178",
+    "tipo": "Humedad",
+    "valor": 47.92,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.724,
+        -9.1513
+      ]
+    },
+    "timestamp": "2026-03-09T20:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S179",
+    "tipo": "Presion",
+    "valor": 1017.17,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4835,
+        -0.3862
+      ]
+    },
+    "timestamp": "2026-03-10T21:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S180",
+    "tipo": "Luminosidad",
+    "valor": 283.88,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1657,
+        -8.6224
+      ]
+    },
+    "timestamp": "2026-03-11T06:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S181",
+    "tipo": "Temperatura",
+    "valor": 24.29,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4207,
+        -3.7036
+      ]
+    },
+    "timestamp": "2026-03-12T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 22.89,
+        "timestamp": "2026-03-12T05:00:00Z"
+      },
+      {
+        "valor": 23.69,
+        "timestamp": "2026-03-12T06:00:00Z"
+      },
+      {
+        "valor": 24.29,
+        "timestamp": "2026-03-12T07:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S182",
+    "tipo": "Humedad",
+    "valor": 50.42,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3975,
+        2.1623
+      ]
+    },
+    "timestamp": "2026-03-13T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S183",
+    "tipo": "Presion",
+    "valor": 1009.53,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7151,
+        -9.1524
+      ]
+    },
+    "timestamp": "2026-03-14T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S184",
+    "tipo": "Luminosidad",
+    "valor": 412.14,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4818,
+        -0.368
+      ]
+    },
+    "timestamp": "2026-03-01T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S185",
+    "tipo": "Temperatura",
+    "valor": 19.9,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1434,
+        -8.6412
+      ]
+    },
+    "timestamp": "2026-03-02T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S186",
+    "tipo": "Humedad",
+    "valor": 63.25,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4055,
+        -3.6982
+      ]
+    },
+    "timestamp": "2026-03-03T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S187",
+    "tipo": "Presion",
+    "valor": 1019.83,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.4005,
+        2.1641
+      ]
+    },
+    "timestamp": "2026-03-04T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S188",
+    "tipo": "Luminosidad",
+    "valor": 524.48,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7255,
+        -9.1347
+      ]
+    },
+    "timestamp": "2026-03-05T14:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S189",
+    "tipo": "Temperatura",
+    "valor": 23.23,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4826,
+        -0.3818
+      ]
+    },
+    "timestamp": "2026-03-06T15:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S190",
+    "tipo": "Humedad",
+    "valor": 78.04,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1568,
+        -8.6147
+      ]
+    },
+    "timestamp": "2026-03-07T16:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 76.64,
+        "timestamp": "2026-03-07T14:00:00Z"
+      },
+      {
+        "valor": 77.44,
+        "timestamp": "2026-03-07T15:00:00Z"
+      },
+      {
+        "valor": 78.04,
+        "timestamp": "2026-03-07T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S191",
+    "tipo": "Presion",
+    "valor": 1017.08,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4224,
+        -3.693
+      ]
+    },
+    "timestamp": "2026-03-08T17:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S192",
+    "tipo": "Luminosidad",
+    "valor": 710.36,
+    "unidad": null,
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.4001,
+        2.1653
+      ]
+    },
+    "timestamp": "2026-03-09T18:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S193",
+    "tipo": "Temperatura",
+    "valor": 27.06,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.718,
+        -9.1322
+      ]
+    },
+    "timestamp": "2026-03-10T19:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S194",
+    "tipo": "Humedad",
+    "valor": 49.19,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4556,
+        -0.3704
+      ]
+    },
+    "timestamp": "2026-03-11T20:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S195",
+    "tipo": "Presion",
+    "valor": 1001.42,
+    "unidad": "mbar",
+    "estado": "mantenimiento",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1716,
+        -8.6201
+      ]
+    },
+    "timestamp": "2026-03-12T21:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S196",
+    "tipo": "Luminosidad",
+    "valor": 685.66,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4248,
+        -3.7092
+      ]
+    },
+    "timestamp": "2026-03-13T06:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S197",
+    "tipo": "Temperatura",
+    "valor": 29.2,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3887,
+        2.1639
+      ]
+    },
+    "timestamp": "2026-03-14T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S198",
+    "tipo": "Humedad",
+    "valor": 65.33,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.729,
+        -9.1509
+      ]
+    },
+    "timestamp": "2026-03-01T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S199",
+    "tipo": "Presion",
+    "valor": 1007.91,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4584,
+        -0.3875
+      ]
+    },
+    "timestamp": "2026-03-02T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 1006.51,
+        "timestamp": "2026-03-02T07:00:00Z"
+      },
+      {
+        "valor": 1007.31,
+        "timestamp": "2026-03-02T08:00:00Z"
+      },
+      {
+        "valor": 1007.91,
+        "timestamp": "2026-03-02T09:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S200",
+    "tipo": "Luminosidad",
+    "valor": 196.12,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1623,
+        -8.6244
+      ]
+    },
+    "timestamp": "2026-03-03T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S201",
+    "tipo": "Temperatura",
+    "valor": 26.15,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4191,
+        -3.7081
+      ]
+    },
+    "timestamp": "2026-03-04T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S202",
+    "tipo": "Humedad",
+    "valor": 45.76,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3796,
+        2.1662
+      ]
+    },
+    "timestamp": "2026-03-05T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S203",
+    "tipo": "Presion",
+    "valor": 1016.52,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7111,
+        -9.138
+      ]
+    },
+    "timestamp": "2026-03-06T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S204",
+    "tipo": "Luminosidad",
+    "valor": 402.24,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4829,
+        -0.3708
+      ]
+    },
+    "timestamp": "2026-03-07T14:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S205",
+    "tipo": "Temperatura",
+    "valor": 19.9,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1505,
+        -8.6397
+      ]
+    },
+    "timestamp": "2026-03-08T15:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S206",
+    "tipo": "Humedad",
+    "valor": 47.93,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4101,
+        -3.7044
+      ]
+    },
+    "timestamp": "2026-03-09T16:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S207",
+    "tipo": "Presion",
+    "valor": 1014.62,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3818,
+        2.1819
+      ]
+    },
+    "timestamp": "2026-03-10T17:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S208",
+    "tipo": "Luminosidad",
+    "valor": 544.12,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7325,
+        -9.1377
+      ]
+    },
+    "timestamp": "2026-03-11T18:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 542.72,
+        "timestamp": "2026-03-11T16:00:00Z"
+      },
+      {
+        "valor": 543.52,
+        "timestamp": "2026-03-11T17:00:00Z"
+      },
+      {
+        "valor": 544.12,
+        "timestamp": "2026-03-11T18:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S209",
+    "tipo": "Temperatura",
+    "valor": 24.09,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4837,
+        -0.3759
+      ]
+    },
+    "timestamp": "2026-03-12T19:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S210",
+    "tipo": "Humedad",
+    "valor": 50.56,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1619,
+        -8.6215
+      ]
+    },
+    "timestamp": "2026-03-13T20:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S211",
+    "tipo": "Presion",
+    "valor": 1025.39,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4215,
+        -3.7185
+      ]
+    },
+    "timestamp": "2026-03-14T21:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S212",
+    "tipo": "Luminosidad",
+    "valor": 560.32,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3865,
+        2.1827
+      ]
+    },
+    "timestamp": "2026-03-01T06:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S213",
+    "tipo": "Temperatura",
+    "valor": 35.17,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7332,
+        -9.1265
+      ]
+    },
+    "timestamp": "2026-03-02T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S214",
+    "tipo": "Humedad",
+    "valor": 81.6,
+    "unidad": "%",
+    "estado": "mantenimiento",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4669,
+        -0.362
+      ]
+    },
+    "timestamp": "2026-03-03T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S215",
+    "tipo": "Presion",
+    "valor": 1007.62,
+    "unidad": null,
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1499,
+        -8.6192
+      ]
+    },
+    "timestamp": "2026-03-04T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S216",
+    "tipo": "Luminosidad",
+    "valor": 536.73,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4078,
+        -3.708
+      ]
+    },
+    "timestamp": "2026-03-05T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S217",
+    "tipo": "Temperatura",
+    "valor": 33.14,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3889,
+        2.1678
+      ]
+    },
+    "timestamp": "2026-03-06T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 31.74,
+        "timestamp": "2026-03-06T09:00:00Z"
+      },
+      {
+        "valor": 32.54,
+        "timestamp": "2026-03-06T10:00:00Z"
+      },
+      {
+        "valor": 33.14,
+        "timestamp": "2026-03-06T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S218",
+    "tipo": "Humedad",
+    "valor": 65.77,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7247,
+        -9.1487
+      ]
+    },
+    "timestamp": "2026-03-07T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S219",
+    "tipo": "Presion",
+    "valor": 1024.61,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4595,
+        -0.3645
+      ]
+    },
+    "timestamp": "2026-03-08T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S220",
+    "tipo": "Luminosidad",
+    "valor": 573.32,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1673,
+        -8.619
+      ]
+    },
+    "timestamp": "2026-03-09T14:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S221",
+    "tipo": "Temperatura",
+    "valor": 20.96,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4257,
+        -3.6996
+      ]
+    },
+    "timestamp": "2026-03-10T15:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S222",
+    "tipo": "Humedad",
+    "valor": 41.76,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3836,
+        2.1755
+      ]
+    },
+    "timestamp": "2026-03-11T16:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S223",
+    "tipo": "Presion",
+    "valor": 998.51,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7295,
+        -9.1243
+      ]
+    },
+    "timestamp": "2026-03-12T17:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S224",
+    "tipo": "Luminosidad",
+    "valor": 506.14,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4614,
+        -0.3658
+      ]
+    },
+    "timestamp": "2026-03-13T18:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S225",
+    "tipo": "Temperatura",
+    "valor": 26.08,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1601,
+        -8.6154
+      ]
+    },
+    "timestamp": "2026-03-14T19:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S226",
+    "tipo": "Humedad",
+    "valor": 66.56,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4307,
+        -3.7033
+      ]
+    },
+    "timestamp": "2026-03-01T20:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 65.16,
+        "timestamp": "2026-03-01T18:00:00Z"
+      },
+      {
+        "valor": 65.96,
+        "timestamp": "2026-03-01T19:00:00Z"
+      },
+      {
+        "valor": 66.56,
+        "timestamp": "2026-03-01T20:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S227",
+    "tipo": "Presion",
+    "valor": 1000.4,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3771,
+        2.1689
+      ]
+    },
+    "timestamp": "2026-03-02T21:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S228",
+    "tipo": "Luminosidad",
+    "valor": 326.41,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7293,
+        -9.1443
+      ]
+    },
+    "timestamp": "2026-03-03T06:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S229",
+    "tipo": "Temperatura",
+    "valor": 33.12,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4561,
+        -0.3735
+      ]
+    },
+    "timestamp": "2026-03-04T07:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S230",
+    "tipo": "Humedad",
+    "valor": 61.52,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1478,
+        -8.6353
+      ]
+    },
+    "timestamp": "2026-03-05T08:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S231",
+    "tipo": "Presion",
+    "valor": 1003.28,
+    "unidad": "mbar",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4125,
+        -3.6896
+      ]
+    },
+    "timestamp": "2026-03-06T09:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ]
+  },
+  {
+    "sensor_id": "S232",
+    "tipo": "Luminosidad",
+    "valor": 519.33,
+    "unidad": "lx",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3948,
+        2.1539
+      ]
+    },
+    "timestamp": "2026-03-07T10:00:00Z",
+    "tags": [
+      "interno",
+      "laboratorio"
+    ]
+  },
+  {
+    "sensor_id": "S233",
+    "tipo": "Temperatura",
+    "valor": 33.55,
+    "unidad": "C",
+    "estado": "mantenimiento",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7217,
+        -9.1416
+      ]
+    },
+    "timestamp": "2026-03-08T11:00:00Z",
+    "tags": [
+      "externo",
+      "azotea"
+    ]
+  },
+  {
+    "sensor_id": "S234",
+    "tipo": "Humedad",
+    "valor": 83.84,
+    "unidad": "%",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.482,
+        -0.3619
+      ]
+    },
+    "timestamp": "2026-03-09T12:00:00Z",
+    "tags": [
+      "interno",
+      "produccion"
+    ]
+  },
+  {
+    "sensor_id": "S235",
+    "tipo": "Presion",
+    "valor": 1003.03,
+    "unidad": "hPa",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.148,
+        -8.6286
+      ]
+    },
+    "timestamp": "2026-03-10T13:00:00Z",
+    "tags": [
+      "interno",
+      "almacen"
+    ],
+    "registros_historicos": [
+      {
+        "valor": 1001.63,
+        "timestamp": "2026-03-10T11:00:00Z"
+      },
+      {
+        "valor": 1002.43,
+        "timestamp": "2026-03-10T12:00:00Z"
+      },
+      {
+        "valor": 1003.03,
+        "timestamp": "2026-03-10T13:00:00Z"
+      }
+    ]
+  },
+  {
+    "sensor_id": "S999",
+    "tipo": "Temperatura",
+    "valor": 24.0,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Madrid",
+      "coordenadas": [
+        40.4168,
+        -3.7038
+      ]
+    },
+    "timestamp": "2026-03-01T00:00:00Z",
+    "tags": [
+      "legacy"
+    ]
+  },
+  {
+    "sensor_id": "S999",
+    "tipo": "Temperatura",
+    "valor": 25.0,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Barcelona",
+      "coordenadas": [
+        41.3874,
+        2.1686
+      ]
+    },
+    "timestamp": "2026-03-01T01:00:00Z",
+    "tags": [
+      "legacy"
+    ]
+  },
+  {
+    "sensor_id": "S999",
+    "tipo": "Temperatura",
+    "valor": 26.0,
+    "unidad": "C",
+    "estado": "activo",
+    "ubicacion": {
+      "ciudad": "Lisboa",
+      "coordenadas": [
+        38.7223,
+        -9.1393
+      ]
+    },
+    "timestamp": "2026-03-01T02:00:00Z",
+    "tags": [
+      "legacy"
+    ]
+  },
+  {
+    "sensor_id": "S983",
+    "tipo": "Temperatura",
+    "valor": 27.0,
+    "unidad": "C",
+    "estado": "decommissioned",
+    "ubicacion": {
+      "ciudad": "Valencia",
+      "coordenadas": [
+        39.4699,
+        -0.3763
+      ]
+    },
+    "timestamp": "2026-03-01T03:00:00Z",
+    "tags": [
+      "legacy"
+    ]
+  },
+  {
+    "sensor_id": "S984",
+    "tipo": "Temperatura",
+    "valor": 28.0,
+    "unidad": "C",
+    "estado": "decommissioned",
+    "ubicacion": {
+      "ciudad": "Porto",
+      "coordenadas": [
+        41.1579,
+        -8.6291
+      ]
+    },
+    "timestamp": "2026-03-01T04:00:00Z",
+    "tags": [
+      "legacy"
+    ]
+  }
+]

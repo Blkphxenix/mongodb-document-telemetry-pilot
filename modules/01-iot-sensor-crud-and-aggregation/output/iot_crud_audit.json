@@ -1,0 +1,18 @@
+{
+  "execution_engine": "document_engine_offline",
+  "initial_seed_documents": 140,
+  "final_collection_documents": 137,
+  "op01_insert_barcelona_humidity": 1,
+  "op02_find_temp_gt_30_count": 11,
+  "op03_update_pressure_to_hpa_modified": 22,
+  "op04_delete_decommissioned_count": 5,
+  "op05_insert_nested_history_subdocs": 3,
+  "op06_find_tag_laboratorio_count": 34,
+  "op07_addtoset_tag_calibrado_modified": 1,
+  "op08_unset_lisboa_coordinates_modified": 27,
+  "op09_find_defined_non_null_unit_count": 134,
+  "op10_inc_luminosidad_plus_5_modified": 33,
+  "luminosidad_mean_before_inc": 511.87,
+  "luminosidad_mean_after_inc": 516.87,
+  "valid_aggregated_groups": 20
+}
