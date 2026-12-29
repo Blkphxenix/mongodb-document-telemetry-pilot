@@ -1,0 +1,23 @@
+{
+  "extract_source": "pokeapi_json_cache",
+  "storage_engine": "document_engine_offline",
+  "raw_payloads_extracted": 36,
+  "upserted_unique_documents": 36,
+  "collection_count_after_duplicate_replay": 36,
+  "flattened_dataframe_shape": [
+    36,
+    18
+  ],
+  "dual_type_species_count": 22,
+  "dual_type_share_pct": 61.11,
+  "mean_base_stat_total": 500.67,
+  "pikachu_verification": {
+    "id_poke": 25,
+    "nombre": "Pikachu",
+    "altura_m": 0.4,
+    "peso_kg": 6.0,
+    "tipos": [
+      "electric"
+    ]
+  }
+}

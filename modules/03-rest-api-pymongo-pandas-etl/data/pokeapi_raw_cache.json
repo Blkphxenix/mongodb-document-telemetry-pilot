@@ -1,0 +1,2827 @@
+[
+  {
+    "id": 1,
+    "name": "bulbasaur",
+    "height": 7,
+    "weight": 69,
+    "base_experience": 64,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "grass"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "poison"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "overgrow"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "chlorophyll"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 45,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 49,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 49,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 45,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "venusaur",
+    "height": 20,
+    "weight": 1000,
+    "base_experience": 263,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "grass"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "poison"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "overgrow"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "chlorophyll"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 82,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 83,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "height": 6,
+    "weight": 85,
+    "base_experience": 62,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fire"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "blaze"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "solar-power"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 39,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 52,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 43,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 50,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "charizard",
+    "height": 17,
+    "weight": 905,
+    "base_experience": 267,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fire"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "blaze"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "solar-power"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 78,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 84,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 78,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 109,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "height": 5,
+    "weight": 90,
+    "base_experience": 63,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "water"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "torrent"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "rain-dish"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 44,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 48,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 50,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 64,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 43,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "blastoise",
+    "height": 16,
+    "weight": 855,
+    "base_experience": 265,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "water"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "torrent"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "rain-dish"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 79,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 83,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 105,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 78,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "butterfree",
+    "height": 11,
+    "weight": 320,
+    "base_experience": 198,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "bug"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "compound-eyes"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "tinted-lens"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 45,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 50,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "pidgeot",
+    "height": 15,
+    "weight": 395,
+    "base_experience": 240,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "normal"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "keen-eye"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "big-pecks"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 83,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 75,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 101,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "height": 4,
+    "weight": 60,
+    "base_experience": 112,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "electric"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "static"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "lightning-rod"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 35,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 55,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 40,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 50,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 50,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "name": "raichu",
+    "height": 8,
+    "weight": 300,
+    "base_experience": 243,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "electric"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "static"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "lightning-rod"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 55,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "name": "nidoking",
+    "height": 14,
+    "weight": 620,
+    "base_experience": 253,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "poison"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "ground"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "poison-point"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "sheer-force"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 81,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 102,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 77,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 75,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "ninetales",
+    "height": 11,
+    "weight": 199,
+    "base_experience": 177,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fire"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "flash-fire"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "drought"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 73,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 76,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 75,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 81,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 59,
+    "name": "arcanine",
+    "height": 19,
+    "weight": 1550,
+    "base_experience": 194,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fire"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "intimidate"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "justified"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 65,
+    "name": "alakazam",
+    "height": 15,
+    "weight": 480,
+    "base_experience": 250,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "psychic"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "synchronize"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "magic-guard"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 55,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 50,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 45,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 135,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 120,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 68,
+    "name": "machamp",
+    "height": 16,
+    "weight": 1300,
+    "base_experience": 253,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fighting"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "guts"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "steadfast"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 55,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 76,
+    "name": "golem",
+    "height": 14,
+    "weight": 3000,
+    "base_experience": 248,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "rock"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "ground"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "rock-head"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "sand-veil"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 120,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 55,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 45,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 82,
+    "name": "magneton",
+    "height": 10,
+    "weight": 600,
+    "base_experience": 163,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "electric"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "steel"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "magnet-pull"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "analytic"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 50,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 120,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 94,
+    "name": "gengar",
+    "height": 15,
+    "weight": 405,
+    "base_experience": 250,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "ghost"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "poison"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "cursed-body"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 75,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "name": "exeggutor",
+    "height": 20,
+    "weight": 1200,
+    "base_experience": 186,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "grass"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "psychic"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "chlorophyll"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "harvest"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 125,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 75,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 55,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "name": "rhydon",
+    "height": 19,
+    "weight": 1200,
+    "base_experience": 170,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "ground"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "rock"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "lightning-rod"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "reckless"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 105,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 120,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 45,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 45,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 40,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "name": "starmie",
+    "height": 11,
+    "weight": 800,
+    "base_experience": 182,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "water"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "psychic"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "illuminate"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "analytic"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 75,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 115,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "name": "scyther",
+    "height": 15,
+    "weight": 560,
+    "base_experience": 100,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "bug"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "swarm"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "steadfast"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 55,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 105,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "name": "gyarados",
+    "height": 65,
+    "weight": 2350,
+    "base_experience": 189,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "water"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "intimidate"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "moxie"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 125,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 79,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 81,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "name": "lapras",
+    "height": 25,
+    "weight": 2200,
+    "base_experience": 187,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "water"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "ice"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "water-absorb"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "hydration"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "name": "vaporeon",
+    "height": 10,
+    "weight": 290,
+    "base_experience": 184,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "water"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "water-absorb"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "hydration"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "name": "jolteon",
+    "height": 8,
+    "weight": 245,
+    "base_experience": 184,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "electric"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "volt-absorb"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "quick-feet"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "name": "flareon",
+    "height": 9,
+    "weight": 250,
+    "base_experience": 184,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fire"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "flash-fire"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "guts"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "name": "aerodactyl",
+    "height": 18,
+    "weight": 590,
+    "base_experience": 180,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "rock"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "rock-head"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "unnerve"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 105,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 60,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 75,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "name": "snorlax",
+    "height": 21,
+    "weight": 4600,
+    "base_experience": 189,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "normal"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "immunity"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "gluttony"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 160,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 30,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "name": "articuno",
+    "height": 17,
+    "weight": 554,
+    "base_experience": 290,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "ice"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "pressure"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "snow-cloak"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 125,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "name": "zapdos",
+    "height": 16,
+    "weight": 526,
+    "base_experience": 290,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "electric"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "pressure"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "static"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 125,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "name": "moltres",
+    "height": 20,
+    "weight": 600,
+    "base_experience": 290,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fire"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "pressure"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "flame-body"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 125,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 85,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 149,
+    "name": "dragonite",
+    "height": 22,
+    "weight": 2100,
+    "base_experience": 300,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "dragon"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "flying"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "inner-focus"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "multiscale"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 91,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 134,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 95,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 150,
+    "name": "mewtwo",
+    "height": 20,
+    "weight": 1220,
+    "base_experience": 340,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "psychic"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "pressure"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "unnerve"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 106,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 154,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "name": "scizor",
+    "height": 18,
+    "weight": 1180,
+    "base_experience": 175,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "bug"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "steel"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "swarm"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "technician"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 130,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 100,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 55,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 80,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 65,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  },
+  {
+    "id": 448,
+    "name": "lucario",
+    "height": 12,
+    "weight": 540,
+    "base_experience": 184,
+    "types": [
+      {
+        "slot": 1,
+        "type": {
+          "name": "fighting"
+        }
+      },
+      {
+        "slot": 2,
+        "type": {
+          "name": "steel"
+        }
+      }
+    ],
+    "abilities": [
+      {
+        "slot": 1,
+        "is_hidden": false,
+        "ability": {
+          "name": "steadfast"
+        }
+      },
+      {
+        "slot": 2,
+        "is_hidden": true,
+        "ability": {
+          "name": "justified"
+        }
+      }
+    ],
+    "stats": [
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "hp"
+        }
+      },
+      {
+        "base_stat": 110,
+        "effort": 0,
+        "stat": {
+          "name": "attack"
+        }
+      },
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "defense"
+        }
+      },
+      {
+        "base_stat": 115,
+        "effort": 0,
+        "stat": {
+          "name": "special-attack"
+        }
+      },
+      {
+        "base_stat": 70,
+        "effort": 0,
+        "stat": {
+          "name": "special-defense"
+        }
+      },
+      {
+        "base_stat": 90,
+        "effort": 0,
+        "stat": {
+          "name": "speed"
+        }
+      }
+    ]
+  }
+]
