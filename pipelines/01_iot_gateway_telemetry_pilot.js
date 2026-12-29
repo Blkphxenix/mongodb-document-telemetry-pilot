@@ -1,7 +1,7 @@
 // =============================================================================
 // Pilot 01: MongoDB IoT Gateway Telemetry Validation & Aggregation Pipeline
 // Runtime:  mongosh (MongoDB 7.0+)
-// Author:   Julian E. De La Cruz Charles (@Blkphxenix)
+// Author:   @Blkphxenix
 // =============================================================================
 
 const dbRef = db.getSiblingDB("telemetry_pilot");
