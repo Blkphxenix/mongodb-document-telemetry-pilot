@@ -1,0 +1,41 @@
+{
+  "execution_engine": "document_engine_offline",
+  "total_documents_ingested": 1615,
+  "typed_query_order_status_int_3": 45,
+  "typed_query_order_status_str_3": 0,
+  "partition_delete_store_1_count": 348,
+  "remaining_after_store_1_delete": 1267,
+  "total_net_order_value_usd": 6430351.82,
+  "total_unshipped_null_date_docs": 170,
+  "overall_late_sla_breach_pct": 31.7,
+  "status_funnel": [
+    {
+      "order_status": 1,
+      "status_label": "Pending",
+      "orders_count": 62,
+      "net_revenue_usd": 242206.66,
+      "share_pct": 3.84
+    },
+    {
+      "order_status": 2,
+      "status_label": "Processing",
+      "orders_count": 63,
+      "net_revenue_usd": 258039.3,
+      "share_pct": 3.9
+    },
+    {
+      "order_status": 3,
+      "status_label": "Rejected",
+      "orders_count": 45,
+      "net_revenue_usd": 187857.33,
+      "share_pct": 2.79
+    },
+    {
+      "order_status": 4,
+      "status_label": "Completed",
+      "orders_count": 1445,
+      "net_revenue_usd": 5742248.53,
+      "share_pct": 89.47
+    }
+  ]
+}

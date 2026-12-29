@@ -1,0 +1,7 @@
+category,line_items,units_sold,gross_revenue_usd,net_revenue_usd,discount_erosion_pct
+Electric Bikes,616,919,2311971.01,2086100.59,9.77
+Road Bikes,595,849,1679458.06,1522635.25,9.34
+Mountain Bikes,582,889,1406171.17,1277346.42,9.16
+Cyclocross Bicycles,526,802,980991.39,885503.96,9.73
+Cruisers Bicycles,600,882,496141.78,450071.2,9.29
+Children Bicycles,587,883,230292.54,208694.35,9.38

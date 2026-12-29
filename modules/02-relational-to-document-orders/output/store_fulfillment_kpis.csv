@@ -1,0 +1,4 @@
+store_id,store_name,total_orders,completed_orders,rejected_orders,unshipped_orders,shipped_orders,late_shipments,net_revenue_usd,avg_order_value_usd,late_sla_breach_pct,rejection_rate_pct
+1,Store 01 · West Coast Bikes,348,284,12,64,284,104,1349016.97,3876.49,36.62,3.45
+2,Store 02 · Metro Flagship,1093,1019,14,74,1019,317,4291515.2,3926.36,31.11,1.28
+3,Store 03 · Regional Hub,174,142,19,32,142,37,789819.65,4539.19,26.06,10.92
